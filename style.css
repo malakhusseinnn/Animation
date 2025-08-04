@@ -1,0 +1,66 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    border: 0px;
+    outline: none;
+    list-style-type: none;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100svh;
+    max-width: 100svw;
+    font-family: "Inter", sans-serif;
+    background-color: antiquewhite;
+}
+
+h2{
+    text-align: center;
+    margin:20px 
+}
+
+.outer{
+    background-color: lightblue;
+    width: 150px;
+    height: 300px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.inner{
+    background-color: black;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    animation-name: see;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+@keyframes see {
+    0%{
+        transform: translate(-50px);
+    }
+    25%{
+        transform: translate(0px);
+    }
+    50%{
+        transform: translate(50px);
+    }
+    75%{
+        transform: translate(0px);
+    }
+    100%{
+        transform: translate(-50px);
+    }
+}
+
